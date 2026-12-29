@@ -2,44 +2,42 @@
 
 AIM : TO DESIGN THE GIVEN ELECTRICAL PRODUCT IN 3D ENVIRONMENT 
 
-CIRCUIT DIAGRAM:
+Circuit diagram :
 
-<img width="792" height="546" alt="image" src="https://github.com/user-attachments/assets/58e291a0-f2af-4ab4-8d39-55a50afae423" /> <br>
+<img width="752" height="520" alt="image" src="https://github.com/user-attachments/assets/26189150-06cc-4461-86c8-007e45bcc44a" /> <br>
 
 Procedure:
 
 Open CATIA 3DEXPERIENCE and select the Electrical 3D Part Design application.
 
-Create a new electrical harness assembly.
+Create a new electrical geometry and define the required electrical components.
 
-Insert the required connector components into the assembly using the Device command.
+Insert the required electrical devices and connectors into the workspace.
 
-Insert the support components and position them along the required wiring path.
+Create the Electrical Branch Geometry for routing the wires.
 
-Select the Branch tab and create the main wiring route between the connector locations.
+Define the branch points and connection locations for the electrical components.
 
-Use the Electrical Branch Geometry command to define the main harness path.
+Use the Branch Set option to create the required wire routing paths.
 
-Create the required branching routes to connect the remaining connectors.
+Connect the electrical components using the required electrical wires.
 
-Use the required routing points to define the direction and shape of each branch.
+Create the necessary branches between the connectors and devices.
 
-Apply suitable bend curves to obtain smooth transitions between the branches.
+Adjust the wire routing paths using suitable bending and positioning operations.
 
-Position the support components along the wiring harness to hold and guide the wires.
+Add the required protective and connection components.
 
-Connect the branch ends to the respective connector locations.
+Check the wire connections and ensure that all branches are properly connected.
 
-Check the alignment, routing path and positioning of all connectors and supports.
-
-Verify the completed 3D wiring harness and save the design.
-
-Ensure that the assembly is saved successfully.
+Save the completed electrical wiring harness model.
 
 Output:
 
-<img width="1587" height="842" alt="image" src="https://github.com/user-attachments/assets/254246cb-b04d-473b-bcde-e2d45e52f667" /> <br>
+<img width="1600" height="874" alt="image" src="https://github.com/user-attachments/assets/238a33f0-cbd4-4574-92c3-f26403d83a77" />
 
 Result:
+
+Thus, the Electrical Wiring Harness was successfully designed in CATIA 3DEXPERIENCE using Electrical 3D Part Design tools by creating branch geometry and connecting the electrical components through suitable wire routing paths.
 
 Thus, the Electrical Wiring Harness was successfully designed in CATIA 3DEXPERIENCE using Electrical 3D Part Design. The connectors and support components were positioned, and the required branching wire routes were created successfully according to the given layout.
